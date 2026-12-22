@@ -3,7 +3,4 @@ def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|
     # If the number of columns in 'a' does not match the length of 'b', return -1.
     if len(a[0]) != len(b):
         return -1
-    ans = []
-    for at in a:
-        ans.append(sum([x * y for x, y in zip(at, b)]))
-    return ans
+    return [sum(att * bt for att, bt in zip(at, b)) for at in a]
