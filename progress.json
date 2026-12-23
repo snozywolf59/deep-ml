@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:36:28.203Z",
+  "generated_at": "2026-12-23T10:51:18.101Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -170,6 +170,19 @@
       "path": "math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma",
       "first_solved_at": "2026-12-23T10:36:27.532Z",
       "last_pushed_at": "2026-12-23T10:36:27.532Z"
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-12-23T10:51:17.458Z",
+      "last_pushed_at": "2026-12-23T10:51:17.458Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
