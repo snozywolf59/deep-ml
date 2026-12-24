@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:54:21.969Z",
+  "generated_at": "2026-12-24T14:57:25.831Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -193,7 +193,7 @@
       "url": "https://www.deep-ml.com/problems/1775",
       "path": "problems/1775-partitioned-inverse-via-schur-complements",
       "first_solved_at": "2026-12-24T14:54:20.980Z",
-      "last_pushed_at": "2026-12-24T14:54:20.980Z",
+      "last_pushed_at": "2026-12-24T14:57:24.885Z",
       "language": "python",
       "lines": 50
     }
