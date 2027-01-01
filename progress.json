@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:46:39.831Z",
+  "generated_at": "2027-01-01T15:59:00.989Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -242,6 +242,19 @@
       "path": "math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity",
       "first_solved_at": "2026-12-29T15:46:38.921Z",
       "last_pushed_at": "2026-12-29T15:46:38.921Z"
+    },
+    "problem:58": {
+      "kind": "problem",
+      "id": "58",
+      "title": "Gaussian Elimination for Solving Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/58",
+      "path": "problems/0058-gaussian-elimination-for-solving-linear-systems",
+      "first_solved_at": "2027-01-01T15:59:01.144Z",
+      "last_pushed_at": "2027-01-01T15:59:01.144Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
