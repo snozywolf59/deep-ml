@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:59:00.989Z",
+  "generated_at": "2027-01-02T08:34:16.435Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -255,6 +255,19 @@
       "last_pushed_at": "2027-01-01T15:59:01.144Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:333": {
+      "kind": "problem",
+      "id": "333",
+      "title": "LU Decomposition of a Square Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/333",
+      "path": "problems/0333-lu-decomposition-of-a-square-matrix",
+      "first_solved_at": "2027-01-02T08:34:15.069Z",
+      "last_pushed_at": "2027-01-02T08:34:15.069Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
